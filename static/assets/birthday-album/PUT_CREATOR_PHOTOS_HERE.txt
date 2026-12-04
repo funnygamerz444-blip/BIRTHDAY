@@ -1,0 +1,3 @@
+Add the birthday photos you want visitors to see in this folder.
+Supported: JPG, JPEG, PNG, WEBP, GIF.
+Visitors can only view the album; there is no upload control.
